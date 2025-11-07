@@ -1,0 +1,22 @@
+# Core testing framework
+pytest
+pytest-asyncio
+
+# DeepEval for LLM evaluation
+deepeval
+
+# OpenAI API
+openai
+
+# LangChain ecosystem for agentic workflows
+langchain
+langchain-core
+langchain-openai
+langchain_community
+langgraph
+
+# Additional utilities
+python-dotenv
+Pillow
+mcp
+faiss-cpu

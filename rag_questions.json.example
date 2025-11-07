@@ -1,0 +1,20 @@
+{
+	"Question 1": [
+		["Your question here in English or any language"],
+		["Expected context/reference answer - what the model should retrieve"],
+		["Actual model output - what your RAG system generated"],
+		["model-name-used"]
+	],
+	"Question 2": [
+		["Another question about your domain"],
+		["Expected reference context"],
+		["Model's actual response"],
+		["model-name-used"]
+	],
+	"Example - Legal Document Analysis": [
+		["Analyze the legal services agreement and list the main lawyer's responsibilities?"],
+		["Consulting and legal support, finding clients, general contractors, subcontractors for work according to the Client's economic activities, conducting negotiations with these parties on concluding civil contracts and agreements, Development and support of contracts, Business correspondence and interaction with government agencies, Resolution of disputes (pre-trial and judicial settlement), Legal support of business processes, Compliance with confidentiality"],
+		["Legal support includes finding clients, conducting negotiations, consulting, developing and supporting contracts, interacting with government agencies, resolving disputes"],
+		["deepseek-ai/DeepSeek-R1-0528"]
+	]
+}
